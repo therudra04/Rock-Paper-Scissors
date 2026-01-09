@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    width: 100vw;
+    height: 15vh;
+    background-color: rgb(16, 147, 129);
+    color: white;
+    text-align: center;
+    padding-top: 4vh;
+    font-family: sans-serif;
+}
+
+table,
+tr,
+th,
+td {
+    border: 2px solid black;
+    padding: 10px;
+    border-collapse: collapse;
+}
+
+.score-board {
+    display: flex;
+    justify-content: space-around;
+}
+
+.score {
+    margin: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.choices {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.choices img {
+    max-width: 100px;
+    height: auto;
+    cursor: pointer;
+}
+
+#computerScore,
+#playerScore,
+#tieScore {
+    font-size: 50px;
+}
+
+#playerScore {
+    color: rgb(0, 255, 13);
+}
+
+#computerScore {
+    color: red;
+}
+
+#tieScore {
+    color: rgb(0, 204, 255);
+}
+
+p {
+    font-size: 30px;
+    font-weight: 900;
+    text-align: center;
+}
+
+#comp-choice {
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.res-container {
+    height: 90px;
+    border: 5px rgb(32, 255, 229);
+    border-style: groove;
+    border-radius: 30px;
+    margin-bottom: 30px;
+    line-height: 1.5;
+    padding: 10px;
+}
+
+#rock:hover,
+#paper:hover,
+#scissors:hover {
+    /* border: 10px solid rgb(0, 0, 0); */
+    transform: translateY(-10px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #000;
+    color: #fff;
+    padding: 12px;
+    text-align: center;
+}
+
+a {
+    color: rgb(234, 91, 91);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        height: 10vh;
+        padding-top: 2vh;
+    }
+
+    .navbar h1 {
+        font-size: 1.5rem;
+    }
+
+    .score-board {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .score {
+        margin: 20px 0;
+    }
+
+    .score h1 {
+        font-size: 1.2rem;
+    }
+
+    #computerScore,
+    #playerScore,
+    #tieScore {
+        font-size: 30px;
+    }
+
+    p {
+        font-size: 20px;
+    }
+
+    #comp-choice {
+        font-size: 16px;
+    }
+
+    .res-container {
+        height: auto;
+        margin-bottom: 20px;
+        padding: 15px;
+    }
+
+    .choices img {
+        max-width: 80px;
+        margin: 0 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        height: 8vh;
+        padding-top: 2vh;
+        margin-bottom: 50px;
+    }
+
+    .navbar h1 {
+        font-size: 1.2rem;
+    }
+
+    .score h1 {
+        font-size: 1rem;
+    }
+
+    #computerScore,
+    #playerScore,
+    #tieScore {
+        font-size: 25px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    #comp-choice {
+        font-size: 14px;
+    }
+
+    .res-container {
+        margin-top: 50px;
+    }
+
+    .choices img {
+        max-width: 60px;
+        margin-top: 100px;
+    }
+}

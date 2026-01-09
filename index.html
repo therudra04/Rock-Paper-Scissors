@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock - Paper - Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h1 id="heading">Rock - Paper - Scissors</h1>
+    </div>
+    <div class="score-board">
+        <div class="score">
+            <h1>Computer's Score</h1>
+            <h2 id="computerScore">0</h2>
+        </div>
+        <div class="score">
+            <h1>Your Score</h1>
+            <h2 id="playerScore">0</h2>
+        </div>
+        <div class="score">
+            <h1>Tie</h1>
+            <h2 id="tieScore">0</h2>
+        </div>
+    </div>
+    <div class="res-container">
+        <p id="result"></p>
+        <p id="comp-choice"></p>
+    </div>
+
+    <div class="choices">
+        <img src="stuff/rock.PNG" alt="" value="rock" onclick="StartGame(this)" id="rock">
+        <img src="stuff/paper.PNG" alt="" value="paper" onclick="StartGame(this)" id="paper">
+        <img src="stuff/scissors.PNG" alt="" value="scissors" onclick="StartGame(this)" id="scissors">
+    </div>
+
+    <div class="contact">
+        <p>Please give a feedback- <a
+                href="mailto:your.email@gmail.com?subject=Website%20Feedback&body=Hi%20there,%0A%0AI%20wanted%20to%20say...">Give
+                feedback</a>
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
